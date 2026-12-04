@@ -12,17 +12,18 @@ package exceptions;
  * 
  * @author mdixon
  */
+
+package exceptions;
+
 public class ArrayProcessor {
 
-    /**
-     * Gets the length of the given array.
-     * 
-     * ANTI-PATTERN IMPLEMENTATION:
-     * Iterates until an ArrayIndexOutOfBoundsException is thrown and caught.
-     * 
-     * @param a the array for which the length is required.
-     * @return the length of the array, or 0 if array is null.
-     */
+    public int getArrayLength(Object[] a) {
+        if (a == null) {
+            return 0;
+        }
+        return a.length;
+    }
+}
     public int getArrayLength(Object[] a) {
         int count = 0;
 
